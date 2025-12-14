@@ -1,0 +1,23 @@
+This project uses data collected from the Samsung Galaxy S smartphone (via its accelerometers and gyroscopes) worn at waist level on 30 volunteers as they completed six activities (walking, walking_upstairs, walking_downstairs, sitting, standing, laying). 
+The data collection was carried out by researchers at Smartlab - Non Linear Complex Systems Laboratory DITEN - Università degli Studi di Genova and published in 2012. 
+
+The data were downloaded from http://archive.ics.uci.edu/ml/datasets/Human+Activity+Recognition+Using+Smartphones as a .zip file 
+containing the following .txt files that were used in this project:
+  activity_labels = names of the six activities subjects engaged in to match the numbers used in the data
+  features = names of the 561 variables that were measured via the wearable smartphone
+  features_info - descriptions of those measurements and their relation to one another
+  README - summary of the experimental conditions, activities and measurement pre-processing
+  subject_test - volunteer participant IDs in the test group
+  subject_train - volunteer participant IDs in the train group
+  X_test - order of activities per volunteer in the test group
+  X_train - order of activities per volunteer in the train group
+  y_test - the measurement of features in the test group
+  y_train - the measurement of features in the test group
+Additional (unused) .txt files included the inertial signals on triaxial variables that produced the 561 features whose measurements are in the y_test and y_train files.
+
+The goals of this project are to demonstrate the ability to to collect, work with, and clean a data set for later analysis. The list of tasks required:
+    1. Merges the training and the test sets to create one data set.
+    2. Extracts only the measurements on the mean and standard deviation for each measurement. 
+    3. Uses descriptive activity names to name the activities in the data set
+    4. Appropriately labels the data set with descriptive variable names. 
+    5. From the data set in step 4, creates a second, independent tidy data set with the average of each variable for each activity and each subject.
